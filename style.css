@@ -228,7 +228,7 @@ legend { font: 700 1.1rem var(--display); color: var(--navy); padding: 0; margin
 .site-footer {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 2rem;
+  gap: 3.5rem;
   padding: 3rem clamp(1rem, 5vw, 4rem) 2rem;
   background: var(--navy);
   color: #dbe8f5;
