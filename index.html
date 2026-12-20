@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sonovex </title> <!-- Ultrasound Gel | Precision in Every Wave -->
+  <meta name="description" content="Sonovex Ultrasound Gel for diagnostic ultrasound use. Order 250ml, 1L or 5L and pay securely online.">
+  <link rel="icon" href="images/favicon.png" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <meta name="google-site-verification" content="B93y2qqg3xlHcjpMRF3DfuvIdicmZKmEMlL6bMDeuvY" />
+  <script type="importmap">
+{ "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a href="#top" class="brand" aria-label="Sonovex home">
+    <img src="images/sonovex logo.jfif" alt="Sonovex">
+  </a>
+  <nav aria-label="Main">
+    <a href="#why">Why Sonovex</a>
+    <a href="#details">Product details</a>
+    <a href="#contact">Contact</a>
+    <a href="#order" class="btn btn-small">Order now</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>Precision in every wave.</h1>
+      <p class="lead">Sonovex removes the air between the transducer and the skin, so sound waves travel smoothly and the image comes out sharp and clear.</p>
+      <p class="audience">Made for radiographers, sonographers, clinics and hospitals.</p>
+      <div class="hero-actions">
+        <a href="#order" class="btn">Order Sonovex</a>
+        <span class="from-price">From <strong>₦800</strong> for 250ml</span>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="waves" aria-hidden="true"></div>
+      <figure class="stage-card">
+        <img id="stageImage" src="images/Front.png" alt="Sonovex Ultrasound Gel label, front">
+      </figure>
+      <div class="thumbs" role="group" aria-label="Product images">
+        <button type="button" class="thumb is-active" data-src="images/Front.png" data-alt="Sonovex Ultrasound Gel label, front">Front label</button>
+        <button type="button" class="thumb" data-src="images/Back.png" data-alt="Sonovex label back with storage and traceability details">Back label</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust" aria-label="Product assurances">
+    <ul>
+      <li><strong>Made in Ibadan</strong><span>Nigerian-made ultrasound gel</span></li>
+      <li><strong>Batch-traceable</strong><span>Batch, manufacture and expiry dates on every label</span></li>
+      <li><strong>NAFDAC number on label</strong><span>Registration printed on each container</span></li>
+      <li><strong>Diagnostic use</strong><span>Made for ultrasound scanning</span></li>
+    </ul>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="why" id="why">
+    <h2>Built for a clear picture and a comfortable scan</h2>
+    <div class="why-grid">
+      <article>
+        <h3>Superior image clarity</h3>
+        <p>Excellent acoustic conductivity for accurate diagnosis.</p>
+      </article>
+      <article>
+        <h3>Smooth glide</h3>
+        <p>The transducer moves easily, with less friction for the patient.</p>
+      </article>
+      <article>
+        <h3>Skin-friendly</h3>
+        <p>Gentle on the skin, non-greasy and easy to wipe off.</p>
+      </article>
+      <article>
+        <h3>Clean and convenient</h3>
+        <p>Does not stain clothes and is simple to clean from probes.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ORDER -->
+  <section class="order" id="order">
+    <h2>Order Sonovex Ultrasound Gel</h2>
+
+    <div class="order-layout">
+      <form id="orderForm" novalidate>
+        <fieldset>
+          <legend>Choose your sizes</legend>
+          <div class="sizes" id="sizes"><!-- filled by script.js --></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Delivery details</legend>
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="0803 000 0000" required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="address">Delivery address</label>
+            <input id="address" name="address" type="text" autocomplete="street-address" required>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="city">City</label>
+              <input id="city" name="city" type="text" autocomplete="address-level2" required>
+            </div>
+            <div class="field">
+              <label for="state">State</label>
+              <select id="state" name="state" autocomplete="address-level1" required></select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Payment method</legend>
+          <div class="methods">
+            <div class="method">
+              <input type="radio" name="gateway" id="gw-paystack" value="paystack" checked>
+              <label for="gw-paystack"><strong>Paystack</strong><span>Card, bank transfer or USSD</span></label>
+            </div>
+            <!-- <div class="method">
+              <input type="radio" name="gateway" id="gw-flutterwave" value="flutterwave">
+              <label for="gw-flutterwave"><strong>Flutterwave</strong><span>Card, bank transfer or USSD</span></label>
+            </div> -->
+            <div class="method">
+              <input type="radio" name="gateway" id="gw-transfer" value="transfer">
+              <label for="gw-transfer"><strong>Bank transfer</strong><span>Send money to our account</span></label>
+            </div>
+            <div class="method">
+              <input type="radio" name="gateway" id="gw-cash" value="cash">
+              <label for="gw-cash"><strong>Pay on delivery</strong><span>Pay cash when it arrives</span></label>
+            </div>
+          </div>
+        </fieldset>
+
+        <p class="form-error" id="formError" role="alert" hidden></p>
+      </form>
+
+      <aside class="summary" aria-live="polite">
+        <h3>Order summary</h3>
+        <dl id="sumList"></dl>
+        <button type="submit" form="orderForm" class="btn btn-block" id="payBtn">Pay securely</button>
+        <p class="secure">Card and online payments are processed by Paystack. Your card details never touch this website.</p>
+      </aside>
+    </div>
+
+    <div class="success" id="success" hidden tabindex="-1">
+      <h3 id="successTitle"></h3>
+      <p id="successMsg"></p>
+      <dl class="bank" id="bankBox" hidden>
+        <div><dt>Bank</dt><dd id="bankName"></dd></div>
+        <div><dt>Account number</dt><dd id="bankNumber"></dd></div>
+        <div><dt>Account name</dt><dd id="bankAccName"></dd></div>
+        <div><dt>Amount</dt><dd id="bankAmount"></dd></div>
+        <div><dt>Payment reference</dt><dd id="bankRef"></dd></div>
+      </dl>
+      <button type="button" class="btn" id="newOrder">Place another order</button>
+    </div>
+  </section>
+
+  <section class="bulk" id="bulk">
+    <div>
+      <h2>Supplying a hospital or large clinic?</h2>
+      <p>Tell us how much you use each month and we will send you a bulk quote.</p>
+    </div>
+    <form id="bulkForm" novalidate>
+      <div class="row">
+        <div class="field"><label for="bName">Contact name</label><input id="bName" type="text" required></div>
+        <div class="field"><label for="bPhone">Phone number</label><input id="bPhone" type="tel" required></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="bOrg">Hospital or clinic</label><input id="bOrg" type="text" required></div>
+        <div class="field"><label for="bVolume">Monthly use</label>
+          <select id="bVolume"><option>Under 10 litres</option><option>10 to 50 litres</option><option>More than 50 litres</option></select></div>
+      </div>
+      <button type="submit" class="btn" id="bulkBtn">Request a bulk quote</button>
+      <p class="bulk-msg" id="bulkMsg" role="status" hidden></p>
+    </form>
+  </section>
+
+  <!-- DETAILS -->
+  <section class="details" id="details">
+    <h2>Product details</h2>
+    <div class="details-grid">
+      <div>
+        <h3>Storage</h3>
+        <ul>
+          <li>Store in a cool, dry place.</li>
+          <li>Keep container tightly closed.</li>
+          <li>Avoid direct sunlight.</li>
+          <li>Do not use if container is damaged or product is contaminated.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Use</h3>
+        <p>For diagnostic ultrasound use.</p>
+        <h3>Made in</h3>
+        <p>Ibadan, Nigeria</p>
+      </div>
+      <div>
+        <h3>Traceability</h3>
+        <!-- Confirm these values with the seller before launch; they come from the sample sticker. -->
+        <p>Every container carries its own batch number, manufacturing date, expiry date and NAFDAC registration number on the label.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <h2>Questions, answered</h2>
+    <details><summary>How should I store Sonovex?</summary><p>Store it in a cool, dry place, keep the container tightly closed and away from direct sunlight.</p></details>
+    <details><summary>Is it safe for skin?</summary><p>It is gentle on the skin, non-greasy and easy to wipe off.</p></details>
+    <details><summary>Will it stain clothes?</summary><p>No. It does not stain clothes and is simple to clean from probes.</p></details>
+    <details><summary>When should I not use it?</summary><p>Do not use it if the container is damaged or the product looks contaminated.</p></details>
+    <details><summary>What is it for?</summary><p>Sonovex is for diagnostic ultrasound use.</p></details>
+    <details><summary>Can I order different sizes together?</summary><p>Yes. Add any mix of 250ml, 1 Litre and 5 Litre in one order.</p></details>
+    <details><summary>How do I pay, and when will it arrive?</summary><p>Pay by card, bank transfer or USSD through Paystack, transfer to our account, or pay cash on delivery. Delivery time depends on your state and appears in your order summary.</p></details>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="contact">
+  <div>
+    <img src="images/sonovex logo.jfif" alt="Sonovex" class="foot-logo">
+    <p>Sonovex Ultrasound Gel<br>2 Ringroad, Ibadan, Nigeria</p>
+  </div>
+  <div>
+    <h3>Contact</h3>
+    <p><a href="tel:+2349032925654">+234 903 292 5654</a></p>
+    <p><a href="mailto:Sonovexultrasoundgel@gmail.com">Sonovexultrasoundgel@gmail.com</a></p>
+  </div>
+  <div>
+    <h3>Follow</h3>
+    <!-- Replace with the real social links -->
+    <p><a href="https://www.instagram.com/sonovex_gel?knvt=Z2gwY2s4bnF4ZGht&utm_source=qr" target="_blank" rel="noopener">Instagram</a></p>
+    <p><a href="https://www.tiktok.com/@sonovex_gel?_r=1&_t=ZS-9BkYVeUvHWh" target="_blank" rel="noopener">Tiktok</a></p>
+    <p><a href="https://wa.me/09032925654" target="_blank" rel="noopener">WhatsApp</a></p>
+  </div>
+<p class="legal">
+  <span>© <span id="year"></span> Sonovex. All rights reserved.</span>
+  <a class="credit" href="https://www.instagram.com/uz_studios.ng" target="_blank" rel="noopener" aria-label="Website by Uz Studios (opens Instagram)">
+    <span>Website by</span>
+    <img src="images/uz-studios.png" alt="Uz Studios" width="96" height="60">
+  </a>
+</p>
+</footer>
+
+<dialog id="lightbox" aria-label="Enlarged product label">
+  <button type="button" id="lbClose" aria-label="Close">×</button>
+  <img id="lbImg" alt="">
+</dialog>
+<div class="mobile-bar" id="mobileBar">
+  <span id="barTotal">From ₦800</span>
+  <a href="#order" class="btn btn-small">Order now</a>
+</div>
+<a class="whatsapp" id="waBtn" target="_blank" rel="noopener">Chat with us</a>
+
+<script src="https://js.paystack.co/v1/inline.js"></script>
+<script src="https://checkout.flutterwave.com/v3.js"></script>
+<script src="script.js"></script>
+<script type="module" src="viewer.js"></script>
+</body>
+</html>
